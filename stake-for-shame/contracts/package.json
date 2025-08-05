@@ -1,0 +1,21 @@
+{
+  "name": "stake-for-shame-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for Stake for Shame habit accountability system",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:polygon": "hardhat run scripts/deploy.js --network polygon",
+    "deploy:polygon-testnet": "hardhat run scripts/deploy.js --network polygon-testnet",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.4",
+    "dotenv": "^16.4.5"
+  }
+} 
